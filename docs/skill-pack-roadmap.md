@@ -11,6 +11,7 @@ plain directories under `skills/` (see `README.md`); nothing here needs Go chang
 | `active-directory` | Internal AD: Kerberos roasting, lockout-aware spraying, NTLM relay, ACL/ADCS abuse, BloodHound |
 | `deserialization` | Java/PHP/Python/.NET/Node/Ruby object payloads, non-destructive PoC discipline, source review |
 | `jwt-oauth` | Identity-protocol deep dive: JWT forgery/confusion, weak secrets, refresh-token confusion, OAuth/OIDC/SAML flows |
+| `race-conditions` | TOCTOU/concurrency: limit overrun, double spend, one-time tokens, quota counters, check-then-act review |
 
 ## Next candidates, cheapest first
 
@@ -22,9 +23,7 @@ plain directories under `skills/` (see `README.md`); nothing here needs Go chang
    `android-surface`-style shape for iOS.
 3. **SAML deep dive** - currently a summary inside `jwt-oauth`; XSW variants and
    signature-wrapping deserve their own playbook.
-4. **Race conditions** - parallel-request primitives (python3 threads, ffuf),
-   limit-overrun on coupon/vote/withdraw flows, database-level window analysis.
-5. **GraphQL depth** - `api-security` covers the basics; batching-based authz
+4. **GraphQL depth** - `api-security` covers the basics; batching-based authz
    bypass, depth/aliasing abuse and persisted-query tampering could be their own skill.
 
 ## Cross-cutting ideas
