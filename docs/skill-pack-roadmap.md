@@ -14,13 +14,11 @@ plain directories under `skills/` (see `README.md`); nothing here needs Go chang
 | `race-conditions` | TOCTOU/concurrency: limit overrun, double spend, one-time tokens, quota counters, check-then-act review |
 | `graphql-depth` | Deep GraphQL: introspection tiers, authz abuse, depth bypass, persisted queries, resolver injection, subscriptions |
 | `saml-depth` | SAML 2.0: XSW variants, signature exclusion/relocation, assertion confusion, XXE, replay, RelayState, IdP confusion |
+| `firmware-iot` | Firmware extraction and triage, static analysis, safe emulation, device web interface; hardware stays with the owner |
 
 ## Next candidates, cheapest first
 
-1. **Firmware / IoT** - binwalk extraction, hardcoded-credential greps, emulation
-   (qemu-user) for a single service, UART/JTAG notes. No new image dependencies for
-   static work; emulation needs qemu, which is a runtime install.
-2. **iOS dynamic** - only meaningful with a jailbroken device or a corellium-style
+1. **iOS dynamic** - only meaningful with a jailbroken device or a corellium-style
    service; static Mach-O analysis (otool, class-dump) works today and belongs in
    `android-surface`-style shape for iOS.
 
