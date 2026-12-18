@@ -13,6 +13,7 @@ plain directories under `skills/` (see `README.md`); nothing here needs Go chang
 | `jwt-oauth` | Identity-protocol deep dive: JWT forgery/confusion, weak secrets, refresh-token confusion, OAuth/OIDC/SAML flows |
 | `race-conditions` | TOCTOU/concurrency: limit overrun, double spend, one-time tokens, quota counters, check-then-act review |
 | `graphql-depth` | Deep GraphQL: introspection tiers, authz abuse, depth bypass, persisted queries, resolver injection, subscriptions |
+| `saml-depth` | SAML 2.0: XSW variants, signature exclusion/relocation, assertion confusion, XXE, replay, RelayState, IdP confusion |
 
 ## Next candidates, cheapest first
 
@@ -22,8 +23,6 @@ plain directories under `skills/` (see `README.md`); nothing here needs Go chang
 2. **iOS dynamic** - only meaningful with a jailbroken device or a corellium-style
    service; static Mach-O analysis (otool, class-dump) works today and belongs in
    `android-surface`-style shape for iOS.
-3. **SAML deep dive** - currently a summary inside `jwt-oauth`; XSW variants and
-   signature-wrapping deserve their own playbook.
 
 ## Cross-cutting ideas
 
