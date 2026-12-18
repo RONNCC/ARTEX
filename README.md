@@ -368,7 +368,11 @@ worker remains confined to the intent it claimed.
 - **Token accounting**: per-task and per-session usage, cache reads/writes, and an LLM record view
   for every call.
 - **MCP servers, skills, memory and a workspace**: extend the agent with remote tools and reusable
-  prompt/playbook material.
+  prompt/playbook material. Shipped skills cover recon (BBOT, nuclei, API surface mapping),
+  web and API testing, Active Directory, cloud and container surface, insecure deserialization,
+  JWT/OAuth identity flows, Android, code audit, patch diffing and binary analysis. See
+  [`skills/`](skills) for the full set and [`docs/skill-pack-roadmap.md`](docs/skill-pack-roadmap.md)
+  for what is planned next.
 - **Optional Ghidra static analysis**: a self-hosted sidecar gives the agent `ghidra_*` tools to
   decompile functions, extract strings and rank attack surface in native binaries; see
   [`docs/ghidra.md`](docs/ghidra.md).
